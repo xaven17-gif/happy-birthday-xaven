@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Happy Birthday 🎂</title>
+<meta name="theme-color" content="#0d0d12">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0d0d12;--p:#16161d;--p2:#1e1e28;--ln:#2d2d3a;--tx:#ececf4;--mu:#8a8a9e;--a:#8f8fff;--b:#ff6fb5;--c:#5ee6d0}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--tx);font:15px/1.6 Inter,system-ui,sans-serif;overflow-x:hidden}
+.mono{font-family:"JetBrains Mono",ui-monospace,monospace}
+.grid-bg{position:fixed;inset:0;z-index:-2;background-image:linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);background-size:44px 44px;mask-image:radial-gradient(ellipse at 50% 30%,#000 30%,transparent 75%)}
+.orb{position:fixed;border-radius:50%;filter:blur(90px);opacity:.35;z-index:-1;animation:fl 14s ease-in-out infinite alternate}
+.o1{width:420px;height:420px;background:var(--a);top:-120px;left:-100px}
+.o2{width:380px;height:380px;background:var(--b);bottom:-100px;right:-80px;animation-delay:-6s}
+@keyframes fl{to{transform:translate(60px,40px) scale(1.15)}}
+nav{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:8px;padding:calc(10px + env(safe-area-inset-top,0px)) 20px 10px;background:#0d0d12cc;backdrop-filter:blur(14px);border-bottom:1px solid var(--ln);font-size:12px;color:var(--mu)}
+nav i{width:10px;height:10px;border-radius:50%;display:inline-block}
+nav b{color:var(--tx);margin-left:8px}
+nav a{margin-left:auto;color:var(--a);text-decoration:none;padding:6px 14px;border:1px solid var(--ln);border-radius:99px}
+.wrap{max-width:900px;margin:0 auto;padding:0 20px}
+.hero{min-height:78vh;display:grid;place-items:center;text-align:center;padding:60px 0}
+.tag{display:inline-block;padding:5px 14px;border:1px solid var(--ln);border-radius:99px;font-size:11px;letter-spacing:.2em;color:var(--c);background:var(--p);animation:up .8s both}
+h1{font-size:clamp(46px,13vw,128px);line-height:.95;letter-spacing:-.05em;font-weight:800;margin:22px 0 14px;background:linear-gradient(100deg,#fff 10%,var(--a) 40%,var(--b) 70%,#fff);background-size:220%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:up 1s .15s both,sh 6s linear infinite}
+@keyframes up{from{opacity:0;transform:translateY(26px);filter:blur(10px)}}
+@keyframes sh{to{background-position:220%}}
+.sub{color:var(--mu);max-width:480px;margin:0 auto;animation:up 1s .3s both}
+.cd{display:flex;justify-content:center;gap:12px;margin:38px 0 30px;animation:up 1s .45s both}
+.cd div{min-width:74px;padding:14px 8px;background:var(--p);border:1px solid var(--ln);border-radius:14px}
+.cd b{display:block;font-size:clamp(24px,7vw,36px);font-weight:600}
+.cd span{font-size:10px;letter-spacing:.15em;color:var(--mu);text-transform:uppercase}
+.cta{display:inline-block;padding:14px 30px;border-radius:99px;background:linear-gradient(90deg,var(--a),var(--b));color:#111;font-weight:700;text-decoration:none;animation:up 1s .6s both;transition:transform .2s,box-shadow .2s}
+.cta:hover{transform:translateY(-2px);box-shadow:0 10px 40px #8f8fff55}
+.tlw{padding:10px 0 50px}
+.timeline{background:var(--p);border:1px solid var(--ln);border-radius:16px;padding:18px 18px 22px}
+.timeline h3{font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:var(--mu);margin-bottom:14px}
+.row{display:grid;grid-template-columns:76px 1fr;gap:12px;align-items:center;margin:9px 0;font-size:12px;color:var(--mu)}
+.tr{position:relative;height:18px;background:var(--p2);border-radius:5px}
+.cl{position:absolute;top:3px;bottom:3px;border-radius:4px;transform-origin:left;animation:gr 1.6s both}
+@keyframes gr{from{transform:scaleX(0)}}
+.ph{position:absolute;top:-6px;bottom:-6px;width:2px;background:var(--b);box-shadow:0 0 10px var(--b);animation:sc 7s linear infinite}
+@keyframes sc{from{left:0}to{left:100%}}
+.card{background:linear-gradient(180deg,var(--p),#12121a);border:1px solid var(--ln);border-radius:20px;padding:clamp(20px,5vw,38px);margin-bottom:60px;box-shadow:0 30px 80px #0008}
+.card h2{font-size:clamp(24px,5vw,34px);letter-spacing:-.03em}
+.card p.l{color:var(--mu);margin:6px 0 22px}
+label{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--mu);margin-bottom:6px}
+input,textarea{width:100%;background:var(--bg);border:1px solid var(--ln);color:var(--tx);border-radius:12px;padding:13px 14px;font:inherit;transition:border-color .2s,box-shadow .2s}
+input:focus,textarea:focus{outline:0;border-color:var(--a);box-shadow:0 0 0 4px #8f8fff22}
+textarea{min-height:140px;resize:vertical}
+.f{margin-bottom:16px;position:relative}
+.cc{position:absolute;right:12px;bottom:10px;font-size:11px;color:var(--mu)}
+button{width:100%;padding:15px;border:0;border-radius:12px;background:linear-gradient(90deg,var(--a),var(--b));color:#111;font:inherit;font-weight:700;cursor:pointer;transition:transform .2s,opacity .2s}
+button:hover{transform:translateY(-1px)}button:disabled{opacity:.5;cursor:wait}
+.hp{position:absolute;left:-9999px}
+.err{color:var(--b);font-size:13px;margin-top:10px;min-height:18px}
+.ok{text-align:center;padding:30px 0;display:none}
+.ok .ck{width:70px;height:70px;border-radius:50%;margin:0 auto 16px;display:grid;place-items:center;font-size:32px;background:linear-gradient(135deg,var(--c),var(--a));color:#111;animation:pop .6s cubic-bezier(.3,1.6,.5,1)}
+@keyframes pop{from{transform:scale(0)}}
+.ok h3{font-size:24px}.ok p{color:var(--mu);margin:6px 0 18px}
+.ok button{width:auto;padding:11px 24px;background:var(--p2);color:var(--tx);border:1px solid var(--ln)}
+footer{text-align:center;color:var(--mu);font-size:12px;padding:0 0 40px}
+.cf{position:fixed;top:-10px;width:8px;height:14px;z-index:50;pointer-events:none;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg);opacity:.8}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<div class="grid-bg"></div><div class="orb o1"></div><div class="orb o2"></div>
+<nav class="mono"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i><b>BirthdayFX</b><a href="#kirim">Kirim ucapan</a></nav>
+<div class="wrap">
+ <section class="hero"><div>
+  <span class="tag mono">// HAPPY BIRTHDAY</span>
+  <h1 id="ttl">15 Januari</h1>
+  <p class="sub" id="sub">Hari spesial yang layak dirayakan bersama. Tinggalkan ucapan dan doa terbaikmu di sini.</p>
+  <div class="cd mono" id="cd"><div><b>--</b><span>Hari</span></div><div><b>--</b><span>Jam</span></div><div><b>--</b><span>Menit</span></div><div><b>--</b><span>Detik</span></div></div>
+  <a class="cta" href="#kirim">Tulis ucapan ✦</a>
+ </div></section>
+ <section class="tlw"><div class="timeline"><h3 class="mono">Timeline · Comp 1</h3>
+  <div class="row mono"><span>Ucapan</span><div class="tr"><div class="cl" style="left:3%;width:62%;background:var(--a)"></div><div class="ph"></div></div></div>
+  <div class="row mono"><span>Doa</span><div class="tr"><div class="cl" style="left:22%;width:50%;background:var(--b);animation-delay:.2s"></div></div></div>
+  <div class="row mono"><span>Kejutan</span><div class="tr"><div class="cl" style="left:48%;width:48%;background:var(--c);animation-delay:.4s"></div></div></div>
+ </div></section>
+ <section class="card" id="kirim">
+  <form id="f" novalidate>
+   <h2>Kirim ucapan</h2><p class="l">Pesanmu akan sampai langsung ke pemilik website.</p>
+   <div class="f"><label for="nm">Nama</label><input id="nm" maxlength="60" autocomplete="name" placeholder="Nama kamu"></div>
+   <div class="f"><label for="ms">Pesan</label><textarea id="ms" maxlength="800" placeholder="Tulis ucapan dan doa terbaikmu…"></textarea><span class="cc mono" id="cc">0/800</span></div>
+   <input class="hp" id="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+   <button id="sb" type="submit">Kirim pesan ▶</button><div class="err" id="er"></div>
+  </form>
+  <div class="ok" id="ok"><div class="ck">✓</div><h3>Terkirim!</h3><p>Terima kasih sudah ikut merayakan 🎉</p><button id="again" type="button">Kirim pesan lagi</button></div>
+ </section>
+ <footer class="mono">Dibuat dengan ♥ · BirthdayFX</footer>
+</div>
+<script>
+// Bagian 1: tidak bergantung pada Firebase, jadi hitung mundur selalu jalan
+var BD={month:1,day:15},$=function(i){return document.getElementById(i)},pad=function(n){return String(n).padStart(2,"0")};
+var M=["Januari","Februari","Maret","April","Mei","Juni","Juli","Agustus","September","Oktober","November","Desember"];
+function target(){var n=new Date(),t=new Date(n.getFullYear(),BD.month-1,BD.day);if(n>=new Date(t.getTime()+864e5))t=new Date(n.getFullYear()+1,BD.month-1,BD.day);return t}
+function tick(){var d=Math.max(0,target()-new Date()),v=[Math.floor(d/864e5),Math.floor(d/36e5)%24,Math.floor(d/6e4)%60,Math.floor(d/1e3)%60],c=$("cd").children;for(var i=0;i<4;i++)c[i].firstChild.textContent=pad(v[i])}
+tick();setInterval(tick,1000);
+$("ms").addEventListener("input",function(){$("cc").textContent=$("ms").value.length+"/800"});
+function confetti(){for(var i=0;i<70;i++){var e=document.createElement("i");e.className="cf";e.style.left=Math.random()*100+"vw";e.style.background=["#8f8fff","#ff6fb5","#5ee6d0","#fff"][i%4];e.style.animationDuration=2+Math.random()*2.5+"s";e.style.animationDelay=Math.random()*.5+"s";document.body.appendChild(e);(function(x){setTimeout(function(){x.remove()},5500)})(e)}}
+$("again").onclick=function(){$("ok").style.display="none";$("f").style.display="block"};
+</script>
+<script type="module">
+// Bagian 2: Firebase (hanya untuk mengirim pesan)
+let db=null,addDoc,collection,serverTimestamp;
+try{
+ const cfg=await import("./firebase-config.js");
+ const {initializeApp}=await import("https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js");
+ const fs=await import("https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js");
+ ({addDoc,collection,serverTimestamp}=fs);
+ BD=cfg.BIRTHDAY;$("ttl").textContent=BD.day+" "+M[BD.month-1];tick();
+ if(cfg.OWNER_NAME)$("sub").textContent="Ulang tahun "+cfg.OWNER_NAME+" — tinggalkan ucapan dan doa terbaikmu di sini.";
+ db=fs.getFirestore(initializeApp(cfg.firebaseConfig));
+}catch(e){console.error("Firebase gagal dimuat:",e)}
+$("f").addEventListener("submit",async ev=>{
+ ev.preventDefault();const er=$("er");er.textContent="";
+ const name=$("nm").value.trim(),text=$("ms").value.trim();
+ if($("hp").value)return;
+ if(!name||!text){er.textContent="Nama dan pesan wajib diisi.";return}
+ const last=+localStorage.getItem("lastSend")||0;
+ if(Date.now()-last<30000){er.textContent="Tunggu sebentar sebelum mengirim lagi.";return}
+ if(!db){er.textContent="Website belum terhubung ke Firebase (cek firebase-config.js).";return}
+ $("sb").disabled=true;$("sb").textContent="Mengirim…";
+ try{await addDoc(collection(db,"messages"),{name,text,createdAt:serverTimestamp()});
+  localStorage.setItem("lastSend",Date.now());$("f").style.display="none";$("ok").style.display="block";confetti();$("f").reset();$("cc").textContent="0/800";
+ }catch(e){er.textContent="Gagal mengirim. Coba lagi nanti."}
+ $("sb").disabled=false;$("sb").textContent="Kirim pesan ▶";
+});
+</script>
+</body>
+</html>
