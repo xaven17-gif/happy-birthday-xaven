@@ -1,11 +1,8 @@
-// Isi dengan konfigurasi dari Firebase Console (Project settings > Your apps > Web app).
-// Nilai ini publik, aman ditaruh di GitHub. Keamanan diatur lewat firestore.rules.
 export const firebaseConfig = {
-  apiKey: "ISI_API_KEY",
-  authDomain: "ISI_PROJECT.firebaseapp.com",
-  projectId: "ISI_PROJECT_ID",
-  appId: "ISI_APP_ID"
+  apiKey: "AIzaSyD-fZab_pSvwoS3YtoLLjNdyJxbr_6oHqc",
+  authDomain: "ulangtahun-xaven-2027-admin.firebaseapp.com",
+  projectId: "ulangtahun-xaven-2027-admin",
+  appId: "1:623218839915:web:5921f5343ec23d401e3c2e"
 };
-// Tanggal ulang tahun (bulan 1-12, tanggal)
 export const BIRTHDAY = { month: 1, day: 15 };
-export const OWNER_NAME = "";   // opsional, contoh: "Rina"
+export const OWNER_NAME = "Xaven";
